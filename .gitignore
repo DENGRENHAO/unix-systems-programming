@@ -1,0 +1,9 @@
+# build artifacts
+sdb
+logger
+logger.so
+*.o
+*.so
+.gdb_history
+.vscode/
+.DS_Store
