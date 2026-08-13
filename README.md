@@ -48,4 +48,4 @@ cd syscall-logger && make
 
 ## Context
 
-Assignment work (HW1, HW3) for Advanced Programming in the UNIX Environment at NYCU (Spring 2024), cleaned up and documented for release.
+Assignment work for Advanced Programming in the UNIX Environment at NYCU (Spring 2024), taught by Prof. Chun-Ying Huang; cleaned up and documented for release.
